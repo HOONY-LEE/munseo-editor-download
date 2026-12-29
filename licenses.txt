@@ -592,3 +592,6 @@ URW Base35의 글꼴 프로그램에서 추출한 이름·Unicode 대응·전진
 원본 프로그램 SHA-256과 생성 방법은 해당 디렉터리의 `source.json`·`README.md`에 있다.
 글꼴 프로그램 바이트와 윤곽선은 이 자료에 포함하지 않는다. 원본의 고지는 패키지에 동봉한
 `data/font-metrics/nimbus-roman/URW-FONT-NOTICE.txt`에 보존한다.
+
+
+Apple 로고는 Apple Inc.의 상표이고 Windows 로고는 Microsoft Corporation의 상표입니다. 내려받을 파일의 운영체제를 알리는 데만 썼으며, 두 회사는 이 프로그램을 만들거나 보증하지 않았습니다.

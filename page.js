@@ -22,7 +22,7 @@ if (phone) {
   const os = /Windows/.test(ua) ? 'win' : /Mac/.test(ua) ? 'mac' : null;
   const link = os && document.querySelector(`.files [data-os="${os}"]`);
   if (link) {
-    get.textContent = link.textContent;
+    get.replaceChildren(...Array.from(link.childNodes, (node) => node.cloneNode(true)));
     get.href = link.href;
     link.classList.add('primary');
     const row = link.closest('li');
